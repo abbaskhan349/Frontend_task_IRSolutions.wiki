@@ -19,14 +19,14 @@ Login and Authentication:
 Integration with a provided login API (https://dummyjson.com/auth/login) is implemented.
 Authentication flow is managed using the Context API or a similar mechanism.
 Private and public routes are established with appropriate user redirection based on authentication status.
-Login credentials ({"username": "kminchelle", "password": "0lelplR"}) are provided for testing.
+Login credentials ({"username": "kminchelle", "password": "0lelplR"}) are provided for testing## .
 
 ### Code Standard:
 The code follows industry-standard best practices for HTML, CSS, and TypeScript.
 Effective organization and documentation of the codebase are prioritized.
 Optional: ESLint and Prettier can be set up for code linting and formatting.
 
-### Additional Features:
+## ### Additional Features:
 Proper error handling is implemented for API interactions.
 A logout button on the homepage demonstrates the authentication flow.
 Vite is recommended for frontend tooling.
