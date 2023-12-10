@@ -26,7 +26,7 @@ The code follows industry-standard best practices for HTML, CSS, and TypeScript.
 Effective organization and documentation of the codebase are prioritized.
 Optional: ESLint and Prettier can be set up for code linting and formatting.
 
-## ### Additional Features:
+## Additional Features:
 Proper error handling is implemented for API interactions.
 A logout button on the homepage demonstrates the authentication flow.
 Vite is recommended for frontend tooling.
