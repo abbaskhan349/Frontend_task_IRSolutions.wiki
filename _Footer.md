@@ -1,11 +1,11 @@
 Muhammad Abbas Khan
 
-AuthContext.tsx
-AuthContextType Interface
-AuthContextType defines the shape of the authentication context.
-isAuthenticated: A boolean indicating whether the user is authenticated.
-token: A string representing the authentication token.
-updateAuthState: A function to update the authentication state.
+# AuthContext.tsx
+## AuthContextType Interface
+* AuthContextType defines the shape of the authentication context.
+> isAuthenticated: A boolean indicating whether the user is authenticated.
+> token: A string representing the authentication token.
+> updateAuthState: A function to update the authentication state.
 AuthContext Creation
 AuthContext is created using createContext to provide a context for managing authentication state.
 AuthProvider is a functional component that serves as the provider for the authentication context.
